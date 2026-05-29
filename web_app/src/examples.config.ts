@@ -1,20 +1,34 @@
 /**
- * Add client work examples here. Paste a YouTube, Vimeo, or Loom share URL —
- * it will be embedded on /examples automatically.
+ * Portfolio examples shown on /examples.
+ * Each entry can link to an interactive demo route under /examples/…
  */
 export type Example = {
   id: string
   title: string
   description: string
-  videoUrl: string
+  demoPath: string
 }
 
 export const examples: Example[] = [
   {
-    id: 'job-costing',
-    title: 'Job costing app',
+    id: 'instant-quote',
+    title: 'Instant quote calculator',
     description:
-      'Built to replace manual spreadsheet tracking. It helps a business price work, track costs, and see whether each job is profitable without digging through separate files.',
-    videoUrl: 'https://www.youtube.com/watch?v=aqz-KE-bpKQ',
+      'A customer-facing quote form for a landscaping business. Pick the job, adjust the size, and watch the ballpark price update live — with mock email previews for the customer and owner.',
+    demoPath: '/examples/instant-quote',
+  },
+  {
+    id: 'barber-dashboard',
+    title: 'Barbershop membership dashboard',
+    description:
+      'An admin panel for a barbershop running visit-based memberships. Track members, check-ins, payments, tiers, and reports — all on mock data with a command palette and dark mode.',
+    demoPath: '/examples/barber-dashboard',
+  },
+  {
+    id: 'job-tracker',
+    title: 'Workshop job profit tracker',
+    description:
+      'A kanban dashboard for a joinery workshop. Track quoted vs actual margin on every job, log time and materials, and spot the ones going underwater before you invoice.',
+    demoPath: '/examples/job-tracker',
   },
 ]
