@@ -130,7 +130,7 @@ function Materials() {
                 <div className="min-w-0">
                   <div className="font-medium truncate">{m.description}</div>
                   <div className="text-xs text-muted-foreground truncate">
-                    {m.jobTitle} · {m.supplier || "—"}
+                    {m.jobTitle} · {m.supplier || "-"}
                   </div>
                 </div>
                 <div className="font-semibold">{formatCurrency(m.cost)}</div>

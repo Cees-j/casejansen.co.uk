@@ -88,12 +88,12 @@ export function ContactForm() {
       </button>
       {status === 'success' && (
         <p className="form-feedback form-feedback--success" role="status">
-          Thanks — your message is on its way.
+          Thanks, your message is on its way.
         </p>
       )}
       {status === 'mailto' && (
         <p className="form-feedback form-feedback--success" role="status">
-          Your email app should open — send the message from there.
+          Your email app should open. Send the message from there.
         </p>
       )}
       {status === 'error' && (

@@ -217,7 +217,7 @@ function Dashboard() {
                       {m.firstName} {m.lastName}
                     </div>
                     <div className="text-xs text-muted-foreground truncate">
-                      with {b?.name ?? "—"}
+                      with {b?.name ?? "-"}
                     </div>
                   </div>
                   <TierBadge tier={m.tier} />

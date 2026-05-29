@@ -123,7 +123,7 @@ function VisitsPage() {
                   return (
                     <tr key={v.id} className="border-b border-border last:border-0 hover:bg-accent/50">
                       <td className="px-6 py-3 text-muted-foreground">{format(new Date(v.date), "d MMM yyyy, HH:mm")}</td>
-                      <td className="px-3 py-3 font-medium">{m ? `${m.firstName} ${m.lastName}` : "—"}</td>
+                      <td className="px-3 py-3 font-medium">{m ? `${m.firstName} ${m.lastName}` : "-"}</td>
                       <td className="px-3 py-3">{getServiceById(v.serviceId)?.name}</td>
                       <td className="px-3 py-3 text-muted-foreground">{getBarberById(v.barberId)?.name}</td>
                     </tr>

@@ -126,7 +126,7 @@ function CheckIn() {
               <div className="rounded-md border border-border p-3">
                 <div className="text-xs text-muted-foreground">Last visit</div>
                 <div className="text-sm font-medium mt-1">
-                  {lastVisit ? format(new Date(lastVisit.date), "d MMM yyyy") : "—"}
+                  {lastVisit ? format(new Date(lastVisit.date), "d MMM yyyy") : "-"}
                 </div>
               </div>
             </div>

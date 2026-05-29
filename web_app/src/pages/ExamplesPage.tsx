@@ -14,7 +14,7 @@ export function ExamplesPage() {
           </Link>
           <h1 className="page-header__title">Example projects</h1>
           <p className="page-header__intro">
-            Interactive demos built for small businesses — click through with sample
+            Interactive demos built for small businesses. Click through with sample
             data, no login required.
           </p>
         </div>

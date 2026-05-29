@@ -46,7 +46,7 @@ function ReportsPage() {
   const barberProductivity = useMemo(() => {
     const ids = [...new Set(visitsInRange.map((v) => v.barberId))];
     return ids.map((id) => ({
-      name: getBarberById(id)?.name ?? "—",
+      name: getBarberById(id)?.name ?? "-",
       visits: visitsInRange.filter((v) => v.barberId === id).length,
     })).sort((a, b) => b.visits - a.visits);
   }, [visitsInRange, getBarberById]);

@@ -214,7 +214,7 @@ function MembersPage() {
                     </td>
                     <td className="px-3 py-3"><TierBadge tier={m.tier} /></td>
                     <td className="px-3 py-3"><StatusBadge status={m.status} /></td>
-                    <td className="px-3 py-3 text-muted-foreground">{getBarberById(m.preferredBarberId)?.name ?? "—"}</td>
+                    <td className="px-3 py-3 text-muted-foreground">{getBarberById(m.preferredBarberId)?.name ?? "-"}</td>
                     <td className="px-3 py-3 text-muted-foreground">{format(new Date(m.joinDate), "d MMM yyyy")}</td>
                     <td className="px-3 py-3">{m.remainingVisits === -1 ? "∞" : m.remainingVisits}</td>
                   </tr>

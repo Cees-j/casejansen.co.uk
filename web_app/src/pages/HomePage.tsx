@@ -85,7 +85,7 @@ export function HomePage() {
           <div className="container problem">
             <p>Your business has outgrown Excel but proper software feels out of reach.</p>
             <p>Off-the-shelf tools don&apos;t quite fit how you work.</p>
-            <p>Agencies quote £20k for work that shouldn&apos;t need anywhere near that budget.</p>
+            <p>Agencies quote £20k for work that shouldn&apos;t cost anywhere near that budget.</p>
           </div>
         </section>
 
@@ -135,7 +135,7 @@ export function HomePage() {
               Example projects
             </h2>
             <p>
-              Check out some example projects — short walkthroughs of tools built
+              Check out some example projects: short walkthroughs of tools built
               to replace spreadsheets and manual admin.
             </p>
             <Link to="/examples" className="btn btn--secondary">

@@ -55,7 +55,7 @@ function PaymentsPage() {
                   return (
                     <tr key={p.id} className={`border-b border-border last:border-0 ${isFailed ? "bg-destructive/5" : ""}`}>
                       <td className="px-6 py-3 text-muted-foreground">{format(new Date(p.date), "d MMM yyyy")}</td>
-                      <td className="px-3 py-3 font-medium">{m ? `${m.firstName} ${m.lastName}` : "—"}</td>
+                      <td className="px-3 py-3 font-medium">{m ? `${m.firstName} ${m.lastName}` : "-"}</td>
                       <td className="px-3 py-3">£{p.amount}</td>
                       <td className="px-3 py-3"><StatusBadge status={p.status} /></td>
                       <td className="px-3 py-3 text-right pr-6">

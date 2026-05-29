@@ -60,7 +60,7 @@ a:hover {
   margin-inline: auto;
 }
 
-/* Hero — headline, subline, button only */
+/* Hero: headline, subline, button only */
 .hero {
   padding: 2rem 0 1.75rem;
   background: linear-gradient(180deg, #fff 0%, var(--color-bg) 100%);
@@ -172,7 +172,7 @@ a:hover {
   margin: 0 0 var(--space-md);
 }
 
-/* Problem — no heading */
+/* Problem: no heading */
 .problem {
   max-width: var(--max-width);
 }

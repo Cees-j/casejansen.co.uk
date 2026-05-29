@@ -21,7 +21,7 @@ test.describe('Job tracker demo', () => {
 
   test('dashboard loads with KPIs and kanban columns', async ({ page }) => {
     await page.goto(DEMO)
-    await expect(page.getByText('Interactive demo — sample data only')).toBeVisible()
+    await expect(page.getByText('Interactive demo, sample data only')).toBeVisible()
     await waitForDashboard(page)
 
     await expect(page.getByText('Jobs this month')).toBeVisible()
@@ -82,7 +82,7 @@ test.describe('Job tracker demo', () => {
     await page.goto(`${DEMO}/time`)
     await expect(page.getByRole('heading', { name: 'Log time' })).toBeVisible()
 
-    await page.locator('select').first().selectOption({ label: 'Henderson Kitchen Island — Henderson' })
+    await page.locator('select').first().selectOption({ label: 'Henderson Kitchen Island · Henderson' })
 
     const hoursPanel = page.locator('.rounded-xl.bg-card.border').filter({ hasText: 'Hours logged so far' })
     const hoursBefore = await hoursPanel.locator('.text-3xl.font-semibold').textContent()

@@ -12,7 +12,7 @@ function visitAt(monthsAgo: number, dayOfMonth: number, hour: number, minute: nu
   return d.toISOString();
 }
 
-/** ~13 visits per month for the last 12 months — stable chart shape. */
+/** ~13 visits per month for the last 12 months. Stable chart shape. */
 export const visits: Visit[] = Array.from({ length: 156 }, (_, i) => {
   const member = members[i % members.length];
   const monthsAgo = Math.floor(i / 13);
@@ -26,7 +26,7 @@ export const visits: Visit[] = Array.from({ length: 156 }, (_, i) => {
   };
 });
 
-// Today's schedule — always 6 visits for the dashboard demo
+// Today's schedule: always 6 visits for the dashboard demo
 const today = new Date();
 for (let i = 0; i < 6; i++) {
   const d = new Date(today);

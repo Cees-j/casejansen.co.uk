@@ -35,7 +35,7 @@ function TimeLog() {
         >
           {jobs.map((j) => (
             <option key={j.id} value={j.id}>
-              {j.title} — {j.customer}
+              {j.title} · {j.customer}
             </option>
           ))}
         </select>

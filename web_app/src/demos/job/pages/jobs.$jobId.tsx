@@ -71,7 +71,7 @@ function JobDetail() {
         <div className="rounded-lg border border-destructive/40 bg-destructive/10 text-destructive px-4 py-3 flex items-center gap-3">
           <AlertTriangle className="size-5 shrink-0" />
           <div className="text-sm">
-            <strong>Warning:</strong> this job is becoming unprofitable — margin dropped{" "}
+            <strong>Warning:</strong> this job is becoming unprofitable. Margin dropped{" "}
             {(ePct - aPct).toFixed(0)} pts below estimate.
           </div>
         </div>
@@ -104,7 +104,7 @@ function JobDetail() {
             {job.time.map((t) => (
               <li key={t.id} className="py-2 flex justify-between text-sm">
                 <span>{new Date(t.date).toLocaleDateString()}</span>
-                <span className="text-muted-foreground">{t.note ?? "—"}</span>
+                <span className="text-muted-foreground">{t.note ?? "-"}</span>
                 <span className="font-medium">{t.hours}h</span>
               </li>
             ))}

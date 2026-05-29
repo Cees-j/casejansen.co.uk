@@ -146,14 +146,14 @@ function Dashboard() {
         <KpiCard
           icon={TrendingUp}
           label="Best job type"
-          value={stats.best ? stats.best.type : "—"}
+          value={stats.best ? stats.best.type : "-"}
           sub={stats.best ? `${stats.best.avg.toFixed(0)}% avg` : undefined}
           tone="good"
         />
         <KpiCard
           icon={TrendingDown}
           label="Worst job type"
-          value={stats.worst ? stats.worst.type : "—"}
+          value={stats.worst ? stats.worst.type : "-"}
           sub={stats.worst ? `${stats.worst.avg.toFixed(0)}% avg` : undefined}
           tone="bad"
         />

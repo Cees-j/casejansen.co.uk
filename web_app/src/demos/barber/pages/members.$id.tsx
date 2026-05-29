@@ -143,7 +143,7 @@ function MemberProfile() {
             <CardTitle className="text-base">Preferred barber</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="text-lg font-medium">{getBarberById(member.preferredBarberId)?.name ?? "—"}</div>
+            <div className="text-lg font-medium">{getBarberById(member.preferredBarberId)?.name ?? "-"}</div>
             <div className="text-xs text-muted-foreground">{getBarberById(member.preferredBarberId)?.speciality}</div>
           </CardContent>
         </Card>

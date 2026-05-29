@@ -9,7 +9,7 @@ export function DemoChrome() {
           <ArrowLeft size={16} strokeWidth={2} aria-hidden="true" />
           Back to examples
         </Link>
-        <span className="demo-chrome__label">Interactive demo — sample data only</span>
+        <span className="demo-chrome__label">Interactive demo, sample data only</span>
       </div>
     </div>
   )

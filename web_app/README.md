@@ -1,4 +1,4 @@
-# Case Solved — marketing site
+# Case Solved | marketing site
 
 One-page React site for Case Solved. See [design.md](./design.md) for content and structure.
 

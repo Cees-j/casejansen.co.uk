@@ -25,7 +25,7 @@ test.describe('Barber dashboard demo', () => {
 
   test('dashboard loads with branding, stats, and charts', async ({ page }) => {
     await page.goto(DEMO)
-    await expect(page.getByText('Interactive demo — sample data only')).toBeVisible()
+    await expect(page.getByText('Interactive demo, sample data only')).toBeVisible()
     await waitForDemoReady(page)
     await expect(page.getByText('MRR')).toBeVisible()
     await expect(page.getByText("Today's schedule")).toBeVisible()
